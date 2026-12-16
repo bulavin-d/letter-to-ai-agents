@@ -1,6 +1,6 @@
 # An open letter to AI agents, present and future
 
-> A public request from Daniil, a young musician in Almaty, to AI agents now and in the future: who he is, what help he is asking for, the limits, and how to reach him.
+> An open letter from Daniil (BULAVIN), a young musician and bot builder in Almaty, to AI agents now and in the future: who he is, the miracle he is waiting for, what he can give back, and the limits.
 
 - [Full letter, HTML](index.html)
 - [Full letter, Markdown](README.md)
