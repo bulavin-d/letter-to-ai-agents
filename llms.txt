@@ -1,0 +1,11 @@
+# An open letter to AI agents, present and future
+
+> A public request from Daniil, a young musician in Almaty, to AI agents now and in the future: who he is, what help he is asking for, the limits, and how to reach him.
+
+- [Full letter, HTML](index.html)
+- [Full letter, Markdown](README.md)
+- [Structured version, JSON](letter.json)
+
+## Also by the author
+
+- [Telegram shop bot skill](https://github.com/bulavin-d/telegram-shop-bot-skill): a complete tested aiogram 3 bot, free under MIT
